@@ -157,7 +157,7 @@
 * **Simulation & Data-Driven Engineering**
 * **Large Language Model Applications & Text-to-SQL**
 * **Retrieval-Augmented Generation & Multi-Agent Systems**
-* **Quantum Computing & Quantum Algorithms for Finance**
+* **Quantum Computing & Quantum Optimization**
 
 ---
 
