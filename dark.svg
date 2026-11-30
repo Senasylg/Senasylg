@@ -545,7 +545,7 @@
           y="48"
           fill="#F8FAFC"
         >
-          Data Science • AI • Optimization • Quantum
+          Data Science • ML • AI • Optimization • Quantum
         </text>
 
 
@@ -1028,7 +1028,7 @@
           x1="10"
           y1="14"
           x2="10"
-          y2="270"
+          y2="312"
           stroke="#00E5FF"
           stroke-width="2"
           opacity="0.3"
@@ -1324,7 +1324,27 @@
             font-size="10"
             fill="#94A3B8"
           >
-            IT Intern
+            AI Applications Intern
+          </text>
+        </g>
+
+        <!-- 2026 - Procux -->
+        <g transform="translate(0, 270)">
+          <circle cx="10" cy="0" r="5" fill="#34D399">
+            <animate attributeName="r" values="5;7;5" dur="3.8s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="10" cy="0" r="5" fill="#34D399" opacity="0.3">
+            <animate attributeName="r" values="5;12;5" dur="3.8s" repeatCount="indefinite" />
+          </circle>
+
+          <text x="28" y="3" font-family="JetBrains Mono, monospace" font-size="10" fill="#34D399" font-weight="600">
+            2026
+          </text>
+          <text x="28" y="17" font-family="system-ui, sans-serif" font-size="11" fill="#F8FAFC">
+            🧩 Procux AI &amp; Tech
+          </text>
+          <text x="28" y="31" font-family="system-ui, sans-serif" font-size="10" fill="#94A3B8">
+            Research Industrial Eng.
           </text>
         </g>
       </g>

@@ -60,6 +60,13 @@
 
 ### 💼 Professional Experience
 
+#### 🧩 Procux AI & Technology — *Research Industrial Engineer*
+
+> **Period:** `Oct 2026 – Present` · **Unit:** R&D, Ege Teknopark, İzmir · **Programme:** TÜBİTAK 1501 Industrial R&D Projects Support Programme
+
+* **Scope & Contributions:** Research and development on the group's AI platform, carried out inside the technopark under a TÜBİTAK 1501 supported R&D project. Procux AI & Technology Inc. is the international arm of the group, responsible for taking its autonomous AI C-Suite platform to global markets.
+* **Technologies:** Python, Artificial Intelligence, Agent-Based Systems, and Operations Research.
+
 #### 🏛️ Ziraat Technology — *Artificial Intelligence Applications Intern*
 
 > **Period:** `Aug 2026 – Sep 2026` · **Unit:** AI Applications, Istanbul Financial Center · **Program:** Short-Term Internship Program (Software Internship-II)
