@@ -64,7 +64,7 @@
 
 > **Period:** `Oct 2026 – Present` · **Unit:** R&D, Ege Teknopark, İzmir · **Program:** TÜBİTAK 1501
 
-> *An Ege Teknopark company building AI software and B2B commerce platforms; Procux AI & Technology Inc. is its international arm.*
+> *An Ege Teknopark company developing AI software and B2B commerce platforms — seven products on a shared technology core, among them an agent-based virtual management platform and a work-order system where critical actions stop for human approval. Procux AI & Technology Inc. is the group's international arm.*
 
 * **Scope & Contributions:** R&D on the group's AI platform.
 * **Technologies:** Python, Artificial Intelligence, Agent-Based Systems, and Operations Research.
