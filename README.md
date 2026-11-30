@@ -32,13 +32,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/B.S.-Industrial%20Engineering-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Industrial Engineering, B.S." />
-      <p><b>Balıkesir University</b> &nbsp;·&nbsp; <code>2022 – 2026</code> &nbsp;·&nbsp; <code>GPA 3.70 / 4.00</code></p>
+      <b>Industrial Engineering</b> <sub>B.S.</sub><br />
+      <sub>BALIKESİR UNIVERSITY &nbsp;·&nbsp; 2022 – 2026 &nbsp;·&nbsp; GPA 3.70 / 4.00</sub>
       <p><b>Focus</b><br />Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/Double%20Major-Computer%20Engineering-8B5CF6?style=for-the-badge&labelColor=0F172A" alt="Computer Engineering, Double Major" />
-      <p><b>Balıkesir University</b> &nbsp;·&nbsp; <code>2023 – 2027</code></p>
+      <b>Computer Engineering</b> <sub>Double Major</sub><br />
+      <sub>BALIKESİR UNIVERSITY &nbsp;·&nbsp; 2023 – 2027</sub>
       <p><b>Focus</b><br />Software Engineering · Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science</p>
     </td>
   </tr>
@@ -59,16 +59,16 @@
 
 #### 🖥️ Procux AI & Technology — *Research Industrial Engineer*
 
-> **Period:** `Oct 2026 – Present` · **Unit:** R&D, Ege Teknopark, İzmir · **Program:** TÜBİTAK 1501
+<sub>Oct 2026 – Present · R&D, Ege Teknopark, İzmir · TÜBİTAK 1501</sub>
 
-> *An Ege Teknopark company developing AI software and B2B commerce platforms — seven products on a shared technology core, among them an agent-based virtual management platform and a work-order system where critical actions stop for human approval. Procux AI & Technology Inc. is the group's international arm.*
+*An Ege Teknopark company developing AI software and B2B commerce platforms — seven products on a shared technology core, among them an agent-based virtual management platform and a work-order system where critical actions stop for human approval. Procux AI & Technology Inc. is the group's international arm.*
 
 * **Scope & Contributions:** R&D on the group's AI platform.
 * **Technologies:** Python, Artificial Intelligence, Agent-Based Systems, and Operations Research.
 
 #### 🏛️ Ziraat Technology — *Artificial Intelligence Applications Intern*
 
-> **Period:** `Aug 2026 – Sep 2026` · **Unit:** AI Applications, Istanbul Financial Center · **Program:** Short-Term Internship Program (Software Internship-II)
+<sub>Aug 2026 – Sep 2026 · AI Applications, Istanbul Financial Center · Short-Term Internship Program (Software Internship-II)</sub>
 
 * **Scope & Contributions:** Completed an eight-task applied AI program in the AI Applications Unit, spanning LLM research, prompt engineering, embedding-based classification, retrieval-augmented generation, and natural-language-to-SQL systems. Every task was delivered as a working system with its own objective test set and measured accuracy.
 * **Featured Projects:**
@@ -82,7 +82,7 @@
 
 #### 🥛 Eker Süt Ürünleri — *Software Intern*
 
-> **Period:** `Jul 2026 – Aug 2026` · **Unit:** Information Technology, Bursa Headquarters · **Program:** Summer Internship Program (Software Internship-I)
+<sub>Jul 2026 – Aug 2026 · Information Technology, Bursa Headquarters · Summer Internship Program (Software Internship-I)</sub>
 
 * **Scope & Contributions:** System analysis, software development, database design, process digitalization, and decision-support solutions.
 * **Featured Projects:**
@@ -94,7 +94,7 @@
 
 #### 🥤 Coca-Cola İçecek — *Production Intern*
 
-> **Period:** `Jul 2025 – Sep 2025` · **Unit:** Production, Bursa Plant · **Program:** Summer Internship Program
+<sub>Jul 2025 – Sep 2025 · Production, Bursa Plant · Summer Internship Program</sub>
 
 * 🌟 **Featured Project:** Digitalization of Water Recovery Systems.
 * **Project Description:** Contributed to the water recovery digitalization project from field analysis through system design and project presentations. Worked on-site to understand the existing process, supported the transition to digital meters, and contributed to the design of monitoring screens and Grafana dashboards.
@@ -104,7 +104,7 @@
 
 #### 🚗 Beyçelik Gestamp Automotive — *Production Intern*
 
-> **Period:** `Jul 2024` · **Unit:** Press Production, Teknosab Plant · **Program:** Summer Internship Program
+<sub>Jul 2024 · Press Production, Teknosab Plant · Summer Internship Program</sub>
 
 * **Scope & Contributions:** Gained hands-on experience across production, quality, logistics, R&D, and process engineering, while analyzing manufacturing workflows and shop-floor operations.
 * **Manufacturing Experience:** Observed diverse manufacturing processes, material transformation methods, press operations, machining workflows, process parameters, and quality control practices.
@@ -116,21 +116,21 @@
 
 #### 🌟 TÜBİTAK 2209-A University Students Research Projects Support Program
 
-> **Project Title:** *Rich, Green & Security-Focused Vehicle Routing for ATM Cash Distribution*
-> **Project Type:** Academic Research & Development Project
-> **Academic Advisor:** *Prof. Dr. İbrahim Küçükkoç*
+**Rich, Green & Security-Focused Vehicle Routing for ATM Cash Distribution**
 
-> **Project Description:** Developed a multi-objective rich vehicle routing model for ATM cash distribution in Balıkesir, considering operational costs, carbon emissions, and security risks. The project focuses on optimizing cash distribution routes while accounting for heterogeneous vehicles, ATM demand, vehicle capacity, and security constraints. An interactive decision-support program was developed to apply the model and evaluate different operational scenarios.
+<sub>ACADEMIC RESEARCH &amp; DEVELOPMENT PROJECT &nbsp;·&nbsp; ADVISOR: PROF. DR. İBRAHİM KÜÇÜKKOÇ</sub>
 
-> **Methodologies:** Mixed-Integer Linear Programming (MILP), Multi-Objective Optimization, Epsilon-Constraint Method, Rich & Green Vehicle Routing Problem, Heterogeneous Fleet Routing, NSGA-II, MTZ Subtour Elimination, and Pareto Analysis.
+* **Project Description:** Developed a multi-objective rich vehicle routing model for ATM cash distribution in Balıkesir, considering operational costs, carbon emissions, and security risks. The project focuses on optimizing cash distribution routes while accounting for heterogeneous vehicles, ATM demand, vehicle capacity, and security constraints. An interactive decision-support program was developed to apply the model and evaluate different operational scenarios.
 
-> **Technologies:** Python, Gurobi, pymoo (NSGA-II), Streamlit, Folium, and ReportLab.
+* **Methodologies:** Mixed-Integer Linear Programming (MILP), Multi-Objective Optimization, Epsilon-Constraint Method, Rich & Green Vehicle Routing Problem, Heterogeneous Fleet Routing, NSGA-II, MTZ Subtour Elimination, and Pareto Analysis.
 
-> **Key Output:** The program lets a planner compare alternative routing solutions and weigh the trade-offs between the three objectives, scenario by scenario.
+* **Technologies:** Python, Gurobi, pymoo (NSGA-II), Streamlit, Folium, and ReportLab.
 
-> **Selected Results:** Formulated all three objectives in a single model without weighted aggregation. A 12-ATM instance solves in under 20 seconds and a full Pareto scan completes within a five-minute budget; nine policy scenarios (cost-, emission- and security-focused, electric fleet, traffic, carbon tax, fast service, fleet sizing) were solved and compared. Model correctness was verified against a hand-enumerated solution — identical route with a 0.5% cost gap. Key finding: route risk can be cut by **15% for only a 3.5% cost increase**, turning an operational intuition into a number a manager can decide on.
+* **Key Output:** The program lets a planner compare alternative routing solutions and weigh the trade-offs between the three objectives, scenario by scenario.
 
-> **📢 Conference Presentation:** Presented as a paper at **ICAME 2026 — The 4th International Conference on Applied Mathematics in Engineering** (Cunda / Ayvalık, 3 September 2026) under the title *“Rich, Green and Security-Focused Route Optimization”* (Paper No. 192). Presentation certificate received. The study is being extended into a journal article.
+* **Selected Results:** Formulated all three objectives in a single model without weighted aggregation. A 12-ATM instance solves in under 20 seconds and a full Pareto scan completes within a five-minute budget; nine policy scenarios (cost-, emission- and security-focused, electric fleet, traffic, carbon tax, fast service, fleet sizing) were solved and compared. Model correctness was verified against a hand-enumerated solution — identical route with a 0.5% cost gap. Key finding: route risk can be cut by **15% for only a 3.5% cost increase**, turning an operational intuition into a number a manager can decide on.
+
+* **📢 Conference Presentation:** Presented as a paper at **ICAME 2026 — The 4th International Conference on Applied Mathematics in Engineering** (Cunda / Ayvalık, 3 September 2026) under the title *“Rich, Green and Security-Focused Route Optimization”* (Paper No. 192). Presentation certificate received. The study is being extended into a journal article.
 
 #### 🤖 AI & Natural Language Processing (NLP)
 
