@@ -32,17 +32,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎓 Industrial Engineering (B.S.)</h4>
-      <b>Balıkesir University</b><br>
-      • <b>Period:</b> <code>2022 – 2026</code><br>
-      • <b>GPA:</b> <code>3.70 / 4.00</code><br>
-      • <b>Focus:</b> Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation
+      <img src="https://img.shields.io/badge/B.S.-Industrial%20Engineering-06B6D4?style=for-the-badge&labelColor=0F172A" alt="Industrial Engineering, B.S." />
+      <p><b>Balıkesir University</b> &nbsp;·&nbsp; <code>2022 – 2026</code> &nbsp;·&nbsp; <code>GPA 3.70 / 4.00</code></p>
+      <p><b>Focus</b><br />Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation</p>
     </td>
     <td width="50%" valign="top">
-      <h4>💻 Computer Engineering (Double Major)</h4>
-      <b>Balıkesir University</b><br>
-      • <b>Period:</b> <code>2023 – 2027</code><br>
-      • <b>Focus:</b> Software Engineering · Data Structures & Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science
+      <img src="https://img.shields.io/badge/Double%20Major-Computer%20Engineering-8B5CF6?style=for-the-badge&labelColor=0F172A" alt="Computer Engineering, Double Major" />
+      <p><b>Balıkesir University</b> &nbsp;·&nbsp; <code>2023 – 2027</code></p>
+      <p><b>Focus</b><br />Software Engineering · Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science</p>
     </td>
   </tr>
 </table>
