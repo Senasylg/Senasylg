@@ -32,13 +32,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Industrial Engineering</b> <sub>B.S.</sub><br />
-      <sub>BALIKESİR UNIVERSITY &nbsp;·&nbsp; 2022 – 2026 &nbsp;·&nbsp; GPA 3.70 / 4.00</sub>
+      <b>Industrial Engineering</b> — <i>B.S.</i><br />
+      <i>Balıkesir University &nbsp;·&nbsp; 2022 – 2026 &nbsp;·&nbsp; GPA 3.70 / 4.00</i>
       <p><b>Focus</b><br />Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation</p>
     </td>
     <td width="50%" valign="top">
-      <b>Computer Engineering</b> <sub>Double Major</sub><br />
-      <sub>BALIKESİR UNIVERSITY &nbsp;·&nbsp; 2023 – 2027</sub>
+      <b>Computer Engineering</b> — <i>Double Major</i><br />
+      <i>Balıkesir University &nbsp;·&nbsp; 2023 – 2027</i>
       <p><b>Focus</b><br />Software Engineering · Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science</p>
     </td>
   </tr>
@@ -59,7 +59,7 @@
 
 #### 🖥️ Procux AI & Technology — *Research Industrial Engineer*
 
-<sub>Oct 2026 – Present · R&D, Ege Teknopark, İzmir · TÜBİTAK 1501</sub>
+*Oct 2026 – Present · R&D, Ege Teknopark, İzmir · TÜBİTAK 1501*
 
 *An Ege Teknopark company developing AI software and B2B commerce platforms — seven products on a shared technology core, among them an agent-based virtual management platform and a work-order system where critical actions stop for human approval. Procux AI & Technology Inc. is the group's international arm.*
 
@@ -68,7 +68,7 @@
 
 #### 🏛️ Ziraat Technology — *Artificial Intelligence Applications Intern*
 
-<sub>Aug 2026 – Sep 2026 · AI Applications, Istanbul Financial Center · Short-Term Internship Program (Software Internship-II)</sub>
+*Aug 2026 – Sep 2026 · AI Applications, Istanbul Financial Center · Short-Term Internship Program (Software Internship-II)*
 
 * **Scope & Contributions:** Completed an eight-task applied AI program in the AI Applications Unit, spanning LLM research, prompt engineering, embedding-based classification, retrieval-augmented generation, and natural-language-to-SQL systems. Every task was delivered as a working system with its own objective test set and measured accuracy.
 * **Featured Projects:**
@@ -82,7 +82,7 @@
 
 #### 🥛 Eker Süt Ürünleri — *Software Intern*
 
-<sub>Jul 2026 – Aug 2026 · Information Technology, Bursa Headquarters · Summer Internship Program (Software Internship-I)</sub>
+*Jul 2026 – Aug 2026 · Information Technology, Bursa Headquarters · Summer Internship Program (Software Internship-I)*
 
 * **Scope & Contributions:** System analysis, software development, database design, process digitalization, and decision-support solutions.
 * **Featured Projects:**
@@ -94,7 +94,7 @@
 
 #### 🥤 Coca-Cola İçecek — *Production Intern*
 
-<sub>Jul 2025 – Sep 2025 · Production, Bursa Plant · Summer Internship Program</sub>
+*Jul 2025 – Sep 2025 · Production, Bursa Plant · Summer Internship Program*
 
 * 🌟 **Featured Project:** Digitalization of Water Recovery Systems.
 * **Project Description:** Contributed to the water recovery digitalization project from field analysis through system design and project presentations. Worked on-site to understand the existing process, supported the transition to digital meters, and contributed to the design of monitoring screens and Grafana dashboards.
@@ -104,7 +104,7 @@
 
 #### 🚗 Beyçelik Gestamp Automotive — *Production Intern*
 
-<sub>Jul 2024 · Press Production, Teknosab Plant · Summer Internship Program</sub>
+*Jul 2024 · Press Production, Teknosab Plant · Summer Internship Program*
 
 * **Scope & Contributions:** Gained hands-on experience across production, quality, logistics, R&D, and process engineering, while analyzing manufacturing workflows and shop-floor operations.
 * **Manufacturing Experience:** Observed diverse manufacturing processes, material transformation methods, press operations, machining workflows, process parameters, and quality control practices.
@@ -118,7 +118,7 @@
 
 **Rich, Green & Security-Focused Vehicle Routing for ATM Cash Distribution**
 
-<sub>ACADEMIC RESEARCH &amp; DEVELOPMENT PROJECT &nbsp;·&nbsp; ADVISOR: PROF. DR. İBRAHİM KÜÇÜKKOÇ</sub>
+*ACADEMIC RESEARCH &amp; DEVELOPMENT PROJECT &nbsp;·&nbsp; ADVISOR: PROF. DR. İBRAHİM KÜÇÜKKOÇ*
 
 * **Project Description:** Developed a multi-objective rich vehicle routing model for ATM cash distribution in Balıkesir, considering operational costs, carbon emissions, and security risks. The project focuses on optimizing cash distribution routes while accounting for heterogeneous vehicles, ATM demand, vehicle capacity, and security constraints. An interactive decision-support program was developed to apply the model and evaluate different operational scenarios.
 
