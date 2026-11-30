@@ -118,7 +118,7 @@
 
 **Rich, Green & Security-Focused Vehicle Routing for ATM Cash Distribution**
 
-*ACADEMIC RESEARCH &amp; DEVELOPMENT PROJECT &nbsp;·&nbsp; ADVISOR: PROF. DR. İBRAHİM KÜÇÜKKOÇ*
+*Academic research & development project · Advisor: Prof. Dr. İbrahim Küçükkoç*
 
 * **Project Description:** Developed a multi-objective rich vehicle routing model for ATM cash distribution in Balıkesir, considering operational costs, carbon emissions, and security risks. The project focuses on optimizing cash distribution routes while accounting for heterogeneous vehicles, ATM demand, vehicle capacity, and security constraints. An interactive decision-support program was developed to apply the model and evaluate different operational scenarios.
 
