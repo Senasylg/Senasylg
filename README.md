@@ -32,23 +32,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Industrial Engineering</b> — <i>B.S.</i>
-      <p>
-        <a href="https://www.balikesir.edu.tr"><img src="https://img.shields.io/badge/Bal%C4%B1kesir%20University-06B6D4?style=flat&labelColor=334155" alt="Balıkesir University" /></a>
-        <img src="https://img.shields.io/badge/Period-2022%20%E2%80%93%202026-0F172A?style=flat&labelColor=334155" alt="Period: 2022 – 2026" />
-        <img src="https://img.shields.io/badge/GPA-3.70%20%2F%204.00-10A37F?style=flat&labelColor=334155" alt="GPA: 3.70 / 4.00" />
-      </p>
-      <b>Focus</b><br />
-      Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation
+      <b>🏭 Industrial Engineering</b> — <i>B.S.</i><br />
+      <i>Balıkesir University &nbsp;·&nbsp; 2022 – 2026 &nbsp;·&nbsp; GPA 3.70 / 4.00</i>
+      <p><b>Focus</b><br />Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation</p>
     </td>
     <td width="50%" valign="top">
-      <b>Computer Engineering</b> — <i>Double Major</i>
-      <p>
-        <a href="https://www.balikesir.edu.tr"><img src="https://img.shields.io/badge/Bal%C4%B1kesir%20University-8B5CF6?style=flat&labelColor=334155" alt="Balıkesir University" /></a>
-        <img src="https://img.shields.io/badge/Period-2023%20%E2%80%93%202027-0F172A?style=flat&labelColor=334155" alt="Period: 2023 – 2027" />
-      </p>
-      <b>Focus</b><br />
-      Software Engineering · Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science
+      <b>💻 Computer Engineering</b> — <i>Double Major</i><br />
+      <i>Balıkesir University &nbsp;·&nbsp; 2023 – 2027</i>
+      <p><b>Focus</b><br />Software Engineering · Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science</p>
     </td>
   </tr>
 </table>
