@@ -22,7 +22,7 @@
 
 * 🌐 **Portfolio**: [sena-saylig-portfolyo.vercel.app](https://sena-saylig-portfolyo.vercel.app)
 * 📍 **Location**: Nilüfer, Bursa, Türkiye
-* 🎯 **Core Focus**: Data Science, Machine Learning, AI Applications, Optimization, Industrial Digitalization & Simulation.
+* 🎯 **Core Focus**: Data Science, Machine Learning, AI Applications, Optimization, Quantum Computing, Industrial Digitalization & Simulation.
 * 💡 **Vision**: Bridging industrial engineering methodologies with modern software architectures to build intelligent, data-driven engineering systems.
 
 ---
