@@ -51,7 +51,7 @@
 
 ### 🏆 Achievements & Honors
 
-* 🥇 **SSB Quantum Algorithm Competition — 1st Place in Türkiye, Banking Category** — Led **Quad-State Collapse**, a four-member team, to first place in the national quantum computing competition organized by the Presidency of Defence Industries (SSB) of the Republic of Türkiye. The team advanced through the online examination and preliminary elimination to the two-day final hackathon on IBM quantum infrastructure at Teknopark İstanbul, where it solved an ATM cash flow optimization problem: a multi-ATM routing and replenishment model that maximizes total service utility under a route-time limit, formulated for quantum solution with QAOA/VQE in Qiskit on IBM hardware.
+* 🥇 **SSB Quantum Algorithm Competition — 1st Place in Türkiye, Banking Category** — **Team Lead** of **Quad-State Collapse**, the four-member team that took first place in the national quantum computing competition organized by the Presidency of Defence Industries (SSB) of the Republic of Türkiye. The team advanced through the online examination and preliminary elimination to the two-day final hackathon on IBM quantum infrastructure at Teknopark İstanbul, where it solved an ATM cash flow optimization problem: a multi-ATM routing and replenishment model that maximizes total service utility under a route-time limit, formulated for quantum solution with QAOA/VQE in Qiskit on IBM hardware.
 * 🎓 **Department Top Student** — Industrial Engineering, Balıkesir University (Class of 2026)
 * 📜 **TÜBİTAK 2209-A Research Grant** — National research funding awarded for the undergraduate thesis project detailed below
 * 🎤 **ICAME 2026 Conference Paper** — Paper No. 192 presented at the 4th International Conference on Applied Mathematics in Engineering (Cunda / Ayvalık, September 2026); presentation certificate received
@@ -60,9 +60,11 @@
 
 ### 💼 Professional Experience
 
-#### 🧩 Procux AI & Technology — *Research Industrial Engineer*
+#### 🖥️ Procux AI & Technology — *Research Industrial Engineer*
 
-> **Period:** `Oct 2026 – Present` · **Unit:** R&D, Ege Teknopark, İzmir · **Programme:** TÜBİTAK 1501
+> **Period:** `Oct 2026 – Present` · **Unit:** R&D, Ege Teknopark, İzmir · **Program:** TÜBİTAK 1501
+
+> *An Ege Teknopark company building AI software and B2B commerce platforms; Procux AI & Technology Inc. is its international arm.*
 
 * **Scope & Contributions:** R&D on the group's AI platform.
 * **Technologies:** Python, Artificial Intelligence, Agent-Based Systems, and Operations Research.
@@ -127,7 +129,7 @@
 
 > **Technologies:** Python, Gurobi, pymoo (NSGA-II), Streamlit, Folium, and ReportLab.
 
-> **Key Output:** Developed an interactive decision-support program for optimizing ATM cash distribution routes and analyzing different scenarios based on cost, environmental impact, and security risk. The system enables comparison of alternative routing solutions and supports the evaluation of trade-offs between the three objectives.
+> **Key Output:** The program lets a planner compare alternative routing solutions and weigh the trade-offs between the three objectives, scenario by scenario.
 
 > **Selected Results:** Formulated all three objectives in a single model without weighted aggregation. A 12-ATM instance solves in under 20 seconds and a full Pareto scan completes within a five-minute budget; nine policy scenarios (cost-, emission- and security-focused, electric fleet, traffic, carbon tax, fast service, fleet sizing) were solved and compared. Model correctness was verified against a hand-enumerated solution — identical route with a 0.5% cost gap. Key finding: route risk can be cut by **15% for only a 3.5% cost increase**, turning an operational intuition into a number a manager can decide on.
 
