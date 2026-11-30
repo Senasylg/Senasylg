@@ -32,13 +32,16 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Industrial Engineering</b> — <i>B.S.</i><br />
-      <i>Balıkesir University &nbsp;·&nbsp; 2022 – 2026 &nbsp;·&nbsp; GPA 3.70 / 4.00</i>
+      <b>Industrial Engineering</b> — <i>B.S.</i><br /><br />
+      <a href="https://www.balikesir.edu.tr"><img src="https://img.shields.io/badge/Bal%C4%B1kesir%20University-06B6D4?style=flat&logo=googlescholar&logoColor=white" alt="Balıkesir University" /></a>
+      <code>2022 – 2026</code>
+      <code>GPA 3.70 / 4.00</code>
       <p><b>Focus</b><br />Operations Research · Optimization · Supply Chain Management · Decision Analysis · Simulation</p>
     </td>
     <td width="50%" valign="top">
-      <b>Computer Engineering</b> — <i>Double Major</i><br />
-      <i>Balıkesir University &nbsp;·&nbsp; 2023 – 2027</i>
+      <b>Computer Engineering</b> — <i>Double Major</i><br /><br />
+      <a href="https://www.balikesir.edu.tr"><img src="https://img.shields.io/badge/Bal%C4%B1kesir%20University-8B5CF6?style=flat&logo=googlescholar&logoColor=white" alt="Balıkesir University" /></a>
+      <code>2023 – 2027</code>
       <p><b>Focus</b><br />Software Engineering · Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Database Systems · Data Science</p>
     </td>
   </tr>
